@@ -1,0 +1,46 @@
+/* Design tokens: Win95 chrome plus a brighter accent set */
+:root {
+  --teal: #008080;
+  --chrome: #c0c0c0;
+  --white: #ffffff;
+  --ink: #000000;
+  --shadow-dark: #808080;
+  --navy: #000080;
+  --error: #b00020;
+  --sunny: #ffd23f;
+  --bubblegum: #ff5fa2;
+  --lime: #8ee000;
+  --sky: #2b9bff;
+  --grape: #b388ff;
+  --tangerine: #ff8c1a;
+  --pixel: 'Press Start 2P', 'Courier New', monospace;
+  --body: 'VT323', 'Courier New', monospace;
+  --bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  color-scheme: light;
+  font-synthesis: none;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background: var(--teal);
+  color: var(--ink);
+  font: 22px/1.25 var(--body);
+}
+
+@media (max-width: 720px) {
+  body {
+    font-size: 20px;
+  }
+}
